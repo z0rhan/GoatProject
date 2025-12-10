@@ -84,6 +84,9 @@ In this case,
 ./build/GoatProject
 ```
 
+# Demo
+![Demo](docs/demo.mp4)
+
 # Screenshot
 As required in the TA meeting.
 
